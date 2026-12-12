@@ -1,0 +1,129 @@
+# ==========================================
+# Secrets & Environment Variables (CRITICAL)
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# ==========================================
+# Python / FastAPI / LangChain
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Packaging & Distribution
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing, Linting & Type Checking
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+.ruff_cache/
+.pyre/
+
+# ==========================================
+# Agentic AI / Vector Stores / Local Data
+# ==========================================
+# Local Vector Databases
+chroma/
+chroma_db/
+faiss_index/
+qdrant_storage/
+milvus_data/
+*.sqlite3
+*.db
+
+# Local Models, Checkpoints & Caches
+models/
+checkpoints/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+.cache/
+huggingface/
+
+# Agent Logs, Traces & Memory Dumps
+logs/
+*.log
+traces/
+agent_memory/
+langsmith_cache/
+
+# ==========================================
+# Node / React / Frontend
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Production Builds & Caches
+frontend/build/
+frontend/dist/
+.next/
+out/
+.vite/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# ==========================================
+# IDEs, Editors & OS Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# Docker & Infrastructure
+# ==========================================
+docker-compose.override.yml
+.docker/
