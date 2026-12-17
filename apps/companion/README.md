@@ -1,10 +1,21 @@
-# Local Companion — Scanner milestone
+# MyHelper local companion
 
-This is the first implementation target. Start with the scanner exercise in `src/myhelper_companion/repository/scanner.py`.
+The companion currently provides repository discovery and file metadata.
+It requires Python 3.10 or newer.
 
-Run tests:
+It also provides SQLite indexing, search, context selection and a local FastAPI
+server. Start the server with `python -m myhelper_companion` after installation.
+See [the API guide](../../docs/API.md) for authentication and example requests.
+See [the workspace guide](../../docs/WORKSPACE.md) for the React interface and
+the built workspace startup command.
 
-```bash
+From this directory, install dependencies and run its tests.
+
+```powershell
 python -m pip install -e ".[dev]"
-pytest
+python -m pytest
 ```
+
+Run `python -m pytest` from the repository root to include both test suites.
+The scanner contract and privacy limits are described in
+[the low level design](../../docs/LLD.md).

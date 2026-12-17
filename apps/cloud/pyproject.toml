@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myhelper-cloud"
+version = "0.1.0"
+description = "Optional MyHelper metadata control plane"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30,<1",
+    "httpx>=0.27,<1",
+    "authlib>=1.6,<2",
+    "itsdangerous>=2.2,<3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

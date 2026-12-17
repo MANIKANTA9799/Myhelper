@@ -16,9 +16,14 @@ Help developers understand, debug, extend, test, and review their existing repos
 - Filename and content search.
 - Focused context retrieval.
 - Basic project metadata persistence when needed.
+- Local dashboard, task history, specialist reviews and shared memory management.
+- Guarded worktree integration, provider settings and privacy controls.
+- Indexed directory visualization and file type summaries.
+- Optional hosted dashboard for paired device and task metadata.
+- Read-only team sharing with explicit device-owner consent.
 
 ## Explicitly deferred
-- Hosted control plane and Vercel deployment.
+- Managed cloud deployment and collaborative editing.
 - Desktop packaging.
 - Cloud execution and distributed orchestration.
 - Vector database and embeddings.

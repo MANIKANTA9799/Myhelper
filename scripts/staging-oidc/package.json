@@ -1,0 +1,8 @@
+{
+  "name": "myhelper-staging-oidc",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "description": "Loopback-only OpenID Connect staging fixture",
+  "dependencies": { "oidc-provider": "9.16.1" }
+}

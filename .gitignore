@@ -2,6 +2,8 @@
 # Secrets & Environment Variables (CRITICAL)
 # ==========================================
 .env
+.env.*
+!.env.example
 .env.local
 .env.*.local
 *.pem
@@ -63,7 +65,12 @@ faiss_index/
 qdrant_storage/
 milvus_data/
 *.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+.local-staging/
 *.db
+*.db-*
 
 # Local Models, Checkpoints & Caches
 models/
@@ -102,6 +109,7 @@ out/
 .parcel-cache/
 .eslintcache
 .stylelintcache
+*.tsbuildinfo
 
 # ==========================================
 # IDEs, Editors & OS Files
